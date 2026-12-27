@@ -11,6 +11,8 @@ ORHAN Studio portfolio site and project application form. The site is served as 
 
 ## Deploy
 
+The Cloudflare Worker is connected to this repository (Workers Builds): pushes to `main` are deployed automatically. To deploy manually instead:
+
 Install Node.js, then authenticate with Cloudflare and deploy from this directory:
 
 ```sh
